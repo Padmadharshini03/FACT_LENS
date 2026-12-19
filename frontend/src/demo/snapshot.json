@@ -1,0 +1,3457 @@
+{
+ "cases": [
+  {
+   "detail": {
+    "id": "CASE-004",
+    "title": "Laboratory Equipment Incident \u2013 Event Sequence",
+    "description": "Fictional laboratory incident where witnesses describe the order of equipment shutdown and panel opening.",
+    "incident_date": "2026-12-15",
+    "location": "Nova Research Lab",
+    "status": "in_review",
+    "is_sample": true,
+    "created_at": "2026-12-19T17:38:33.717248Z",
+    "updated_at": "2026-12-19T17:38:33.727542Z",
+    "statement_count": 2,
+    "witness_count": 2,
+    "finding_count": 1,
+    "pending_count": 1,
+    "last_analysis": "2026-12-19T17:38:33.725295Z",
+    "witnesses": [
+     {
+      "id": "51a8cff30726",
+      "label": "Witness A",
+      "role": ""
+     },
+     {
+      "id": "b634bdb82a99",
+      "label": "Witness B",
+      "role": ""
+     }
+    ],
+    "statements": [
+     {
+      "id": "1ee16a22433d",
+      "witness_id": "51a8cff30726",
+      "witness_label": "Witness A",
+      "witness_role": "",
+      "text": "At 2:00 PM, the equipment was switched off. At 2:15 PM, the technician opened the equipment panel.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 98,
+      "created_at": "2026-12-19T17:38:33.718389Z"
+     },
+     {
+      "id": "9695c907f616",
+      "witness_id": "b634bdb82a99",
+      "witness_label": "Witness B",
+      "witness_role": "",
+      "text": "At 2:00 PM, the technician opened the equipment panel. At 2:15 PM, the equipment was switched off.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 98,
+      "created_at": "2026-12-19T17:38:33.718971Z"
+     }
+    ],
+    "history": [
+     {
+      "id": "030b95892163",
+      "started_at": "2026-12-19T17:38:33.720560Z",
+      "completed_at": "2026-12-19T17:38:33.725295Z",
+      "duration_ms": 5,
+      "provider": "rules",
+      "status": "completed",
+      "statements_count": 2,
+      "facts_count": 10,
+      "events_count": 4,
+      "findings_count": 1,
+      "message": "Analysis completed: 1 potential inconsistencies across 2 statements."
+     }
+    ],
+    "notes": []
+   },
+   "facts": [
+    {
+     "id": "a5c097bc9038",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "category": "time",
+     "subject": "equipment switched off",
+     "attribute": "time",
+     "value": "2:00 PM",
+     "normalized_value": "14:00",
+     "compare_key": "time:switch_off:equipment",
+     "context": {
+      "approximate": false,
+      "event": "switch_off:equipment"
+     },
+     "excerpt": "At 2:00 PM, the equipment was switched off.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "b0370e5d8fb4",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "category": "action",
+     "subject": "equipment",
+     "attribute": "action",
+     "value": "equipment switched off",
+     "normalized_value": "affirmed",
+     "compare_key": "action:switch_off:equipment",
+     "context": {
+      "event": "switch_off:equipment",
+      "action": "switch_off",
+      "self": false
+     },
+     "excerpt": "At 2:00 PM, the equipment was switched off.",
+     "sentence_index": 0,
+     "char_start": 30,
+     "char_end": 42,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "c9672f03da91",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "category": "time",
+     "subject": "equipment panel opened",
+     "attribute": "time",
+     "value": "2:15 PM",
+     "normalized_value": "14:15",
+     "compare_key": "time:open:panel",
+     "context": {
+      "approximate": false,
+      "event": "open:panel"
+     },
+     "excerpt": "At 2:15 PM, the technician opened the equipment panel.",
+     "sentence_index": 1,
+     "char_start": 47,
+     "char_end": 54,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "5161f256042e",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "category": "person",
+     "subject": "technician",
+     "attribute": "entity",
+     "value": "technician",
+     "normalized_value": "technician",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "At 2:15 PM, the technician opened the equipment panel.",
+     "sentence_index": 1,
+     "char_start": 60,
+     "char_end": 70,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "04777320e9b8",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "category": "action",
+     "subject": "equipment panel",
+     "attribute": "action",
+     "value": "equipment panel opened",
+     "normalized_value": "affirmed",
+     "compare_key": "action:open:panel",
+     "context": {
+      "event": "open:panel",
+      "action": "open",
+      "self": false
+     },
+     "excerpt": "At 2:15 PM, the technician opened the equipment panel.",
+     "sentence_index": 1,
+     "char_start": 71,
+     "char_end": 77,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "67bfb53aecda",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "category": "time",
+     "subject": "equipment panel opened",
+     "attribute": "time",
+     "value": "2:00 PM",
+     "normalized_value": "14:00",
+     "compare_key": "time:open:panel",
+     "context": {
+      "approximate": false,
+      "event": "open:panel"
+     },
+     "excerpt": "At 2:00 PM, the technician opened the equipment panel.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "10b91ce95299",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "category": "person",
+     "subject": "technician",
+     "attribute": "entity",
+     "value": "technician",
+     "normalized_value": "technician",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "At 2:00 PM, the technician opened the equipment panel.",
+     "sentence_index": 0,
+     "char_start": 16,
+     "char_end": 26,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "d876910b1bc7",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "category": "action",
+     "subject": "equipment panel",
+     "attribute": "action",
+     "value": "equipment panel opened",
+     "normalized_value": "affirmed",
+     "compare_key": "action:open:panel",
+     "context": {
+      "event": "open:panel",
+      "action": "open",
+      "self": false
+     },
+     "excerpt": "At 2:00 PM, the technician opened the equipment panel.",
+     "sentence_index": 0,
+     "char_start": 27,
+     "char_end": 33,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "5f7276c6d222",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "category": "time",
+     "subject": "equipment switched off",
+     "attribute": "time",
+     "value": "2:15 PM",
+     "normalized_value": "14:15",
+     "compare_key": "time:switch_off:equipment",
+     "context": {
+      "approximate": false,
+      "event": "switch_off:equipment"
+     },
+     "excerpt": "At 2:15 PM, the equipment was switched off.",
+     "sentence_index": 1,
+     "char_start": 58,
+     "char_end": 65,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "5dca2a88c8f4",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "category": "action",
+     "subject": "equipment",
+     "attribute": "action",
+     "value": "equipment switched off",
+     "normalized_value": "affirmed",
+     "compare_key": "action:switch_off:equipment",
+     "context": {
+      "event": "switch_off:equipment",
+      "action": "switch_off",
+      "self": false
+     },
+     "excerpt": "At 2:15 PM, the equipment was switched off.",
+     "sentence_index": 1,
+     "char_start": 85,
+     "char_end": 97,
+     "confidence": 0.85,
+     "source": "rules"
+    }
+   ],
+   "events": [
+    {
+     "id": "7619878099d2",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "action": "switch_off",
+     "entity": "equipment",
+     "event_key": "switch_off:equipment",
+     "description": "equipment switched off",
+     "time": "14:00",
+     "date": null,
+     "location": null,
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 2:00 PM, the equipment was switched off.",
+     "char_start": 30,
+     "char_end": 42
+    },
+    {
+     "id": "2e88b324372b",
+     "statement_id": "1ee16a22433d",
+     "witness_id": "51a8cff30726",
+     "action": "open",
+     "entity": "panel",
+     "event_key": "open:panel",
+     "description": "equipment panel opened",
+     "time": "14:15",
+     "date": null,
+     "location": null,
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 2:15 PM, the technician opened the equipment panel.",
+     "char_start": 71,
+     "char_end": 77
+    },
+    {
+     "id": "7807427e17c2",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "action": "open",
+     "entity": "panel",
+     "event_key": "open:panel",
+     "description": "equipment panel opened",
+     "time": "14:00",
+     "date": null,
+     "location": null,
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 2:00 PM, the technician opened the equipment panel.",
+     "char_start": 27,
+     "char_end": 33
+    },
+    {
+     "id": "6e545bc666a8",
+     "statement_id": "9695c907f616",
+     "witness_id": "b634bdb82a99",
+     "action": "switch_off",
+     "entity": "equipment",
+     "event_key": "switch_off:equipment",
+     "description": "equipment switched off",
+     "time": "14:15",
+     "date": null,
+     "location": null,
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 2:15 PM, the equipment was switched off.",
+     "char_start": 85,
+     "char_end": 97
+    }
+   ],
+   "findings": [
+    {
+     "id": "c64332a46fb8c68e",
+     "code": "F-01",
+     "investigation_id": "CASE-004",
+     "category": "sequence",
+     "subject": "equipment panel opening / equipment switch-off",
+     "attribute": "event order",
+     "witness_a_id": "51a8cff30726",
+     "witness_b_id": "b634bdb82a99",
+     "statement_a_id": "1ee16a22433d",
+     "statement_b_id": "9695c907f616",
+     "value_a": "equipment switched off (2:00 PM) \u2192 equipment panel opened (2:15 PM)",
+     "value_b": "equipment panel opened (2:00 PM) \u2192 equipment switched off (2:15 PM)",
+     "excerpt_a": "At 2:00 PM, the equipment was switched off. \u2026 At 2:15 PM, the technician opened the equipment panel.",
+     "excerpt_b": "At 2:00 PM, the technician opened the equipment panel. \u2026 At 2:15 PM, the equipment was switched off.",
+     "spans_a": [
+      {
+       "start": 0,
+       "end": 43,
+       "kind": "sentence"
+      },
+      {
+       "start": 44,
+       "end": 98,
+       "kind": "sentence"
+      },
+      {
+       "start": 3,
+       "end": 10,
+       "kind": "value"
+      },
+      {
+       "start": 47,
+       "end": 54,
+       "kind": "value"
+      },
+      {
+       "start": 0,
+       "end": 43,
+       "kind": "sentence"
+      },
+      {
+       "start": 44,
+       "end": 98,
+       "kind": "sentence"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 0,
+       "end": 54,
+       "kind": "sentence"
+      },
+      {
+       "start": 55,
+       "end": 98,
+       "kind": "sentence"
+      },
+      {
+       "start": 3,
+       "end": 10,
+       "kind": "value"
+      },
+      {
+       "start": 58,
+       "end": 65,
+       "kind": "value"
+      },
+      {
+       "start": 0,
+       "end": 54,
+       "kind": "sentence"
+      },
+      {
+       "start": 55,
+       "end": 98,
+       "kind": "sentence"
+      }
+     ],
+     "fact_ids": [
+      "a5c097bc9038",
+      "c9672f03da91",
+      "67bfb53aecda",
+      "5f7276c6d222"
+     ],
+     "event_ids": [
+      "7619878099d2",
+      "2e88b324372b",
+      "7807427e17c2",
+      "6e545bc666a8"
+     ],
+     "explanation": "Both statements describe the same two events \u2014 equipment panel opening and equipment switch-off \u2014 but place them in opposite order. Witness A puts the equipment switch-off first; Witness B puts the equipment panel opening first.",
+     "caveat": "Order is derived from the times each witness stated. The engine does not judge which account is accurate.",
+     "confidence": 0.85,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    }
+   ],
+   "corroborated": [
+    {
+     "key": "action:switch_off:equipment",
+     "value": "affirmed",
+     "statements": 2
+    },
+    {
+     "key": "action:open:panel",
+     "value": "affirmed",
+     "statements": 2
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "detail": {
+    "id": "CASE-003",
+    "title": "Parking Lot Incident \u2013 Consistency Control",
+    "description": "Fictional control case with consistent, paraphrased statements. Used to test false-positive resistance.",
+    "incident_date": "2026-12-16",
+    "location": "Sunrise Parking Area",
+    "status": "analysed",
+    "is_sample": true,
+    "created_at": "2026-12-19T17:38:33.693806Z",
+    "updated_at": "2026-12-19T17:38:33.706465Z",
+    "statement_count": 3,
+    "witness_count": 3,
+    "finding_count": 0,
+    "pending_count": 0,
+    "last_analysis": "2026-12-19T17:38:33.704765Z",
+    "witnesses": [
+     {
+      "id": "b6972b25b9cf",
+      "label": "Witness A",
+      "role": ""
+     },
+     {
+      "id": "6eccb2f3cc3e",
+      "label": "Witness B",
+      "role": ""
+     },
+     {
+      "id": "5055fc0ae4c2",
+      "label": "Witness C",
+      "role": ""
+     }
+    ],
+    "statements": [
+     {
+      "id": "f100674fff5a",
+      "witness_id": "b6972b25b9cf",
+      "witness_label": "Witness A",
+      "witness_role": "",
+      "text": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area. Two people were inside the car.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 108,
+      "created_at": "2026-12-19T17:38:33.694740Z"
+     },
+     {
+      "id": "3dc278159863",
+      "witness_id": "6eccb2f3cc3e",
+      "witness_label": "Witness B",
+      "witness_role": "",
+      "text": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area. There were two people inside the vehicle.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 122,
+      "created_at": "2026-12-19T17:38:33.695421Z"
+     },
+     {
+      "id": "4f5fb5e7d3cb",
+      "witness_id": "5055fc0ae4c2",
+      "witness_label": "Witness C",
+      "witness_role": "",
+      "text": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026. The vehicle contained two people.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 109,
+      "created_at": "2026-12-19T17:38:33.695961Z"
+     }
+    ],
+    "history": [
+     {
+      "id": "90b5e595b888",
+      "started_at": "2026-12-19T17:38:33.698124Z",
+      "completed_at": "2026-12-19T17:38:33.704765Z",
+      "duration_ms": 7,
+      "provider": "rules",
+      "status": "completed",
+      "statements_count": 3,
+      "facts_count": 18,
+      "events_count": 3,
+      "findings_count": 0,
+      "message": "Analysis completed: 0 potential inconsistencies across 3 statements."
+     }
+    ],
+    "notes": []
+   },
+   "facts": [
+    {
+     "id": "c034cc416024",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "category": "time",
+     "subject": "blue car entered (Sunrise Parking Area)",
+     "attribute": "time",
+     "value": "6:00 PM",
+     "normalized_value": "18:00",
+     "compare_key": "time:enter:vehicle",
+     "context": {
+      "approximate": false,
+      "event": "enter:vehicle"
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "76219d5d6f2c",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "16 December 2026",
+     "normalized_value": "2026-12-16",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 14,
+     "char_end": 30,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "69d544465cee",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "category": "object",
+     "subject": "vehicle",
+     "attribute": "colour",
+     "value": "blue car",
+     "normalized_value": "blue",
+     "compare_key": "colour:vehicle",
+     "context": {
+      "noun": "car"
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 40,
+     "char_end": 48,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "6f5fd68535bf",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "category": "action",
+     "subject": "blue car",
+     "attribute": "action",
+     "value": "blue car entered (Sunrise Parking Area)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:vehicle",
+     "context": {
+      "event": "enter:vehicle",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 49,
+     "char_end": 54,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "2896e03fca3b",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "category": "location",
+     "subject": "named place",
+     "attribute": "location",
+     "value": "Sunrise Parking Area",
+     "normalized_value": "sunrise parking area",
+     "compare_key": null,
+     "context": {
+      "proper": true
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 59,
+     "char_end": 79,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "02ff0f016036",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "category": "quantity",
+     "subject": "people",
+     "attribute": "count",
+     "value": "two people",
+     "normalized_value": "2",
+     "compare_key": "count:people",
+     "context": {
+      "container": "vehicle"
+     },
+     "excerpt": "There were two people inside the vehicle.",
+     "sentence_index": 1,
+     "char_start": 92,
+     "char_end": 102,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "f6eec894aad3",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "category": "object",
+     "subject": "vehicle",
+     "attribute": "colour",
+     "value": "blue car",
+     "normalized_value": "blue",
+     "compare_key": "colour:vehicle",
+     "context": {
+      "noun": "car"
+     },
+     "excerpt": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026.",
+     "sentence_index": 0,
+     "char_start": 2,
+     "char_end": 10,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "9df274f742be",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "category": "action",
+     "subject": "blue car",
+     "attribute": "action",
+     "value": "blue car entered (Sunrise Parking Area)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:vehicle",
+     "context": {
+      "event": "enter:vehicle",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026.",
+     "sentence_index": 0,
+     "char_start": 11,
+     "char_end": 18,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "1133c3cd3e0c",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "category": "location",
+     "subject": "named place",
+     "attribute": "location",
+     "value": "Sunrise Parking Area",
+     "normalized_value": "sunrise parking area",
+     "compare_key": null,
+     "context": {
+      "proper": true
+     },
+     "excerpt": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026.",
+     "sentence_index": 0,
+     "char_start": 23,
+     "char_end": 43,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "f63f3b9ef6b3",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "category": "time",
+     "subject": "blue car entered (Sunrise Parking Area)",
+     "attribute": "time",
+     "value": "6:00 PM",
+     "normalized_value": "18:00",
+     "compare_key": "time:enter:vehicle",
+     "context": {
+      "approximate": false,
+      "event": "enter:vehicle"
+     },
+     "excerpt": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026.",
+     "sentence_index": 0,
+     "char_start": 47,
+     "char_end": 54,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "6f3e4f20d0ae",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "16 December 2026",
+     "normalized_value": "2026-12-16",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026.",
+     "sentence_index": 0,
+     "char_start": 58,
+     "char_end": 74,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "e4adeb86263f",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "category": "quantity",
+     "subject": "people",
+     "attribute": "count",
+     "value": "two people",
+     "normalized_value": "2",
+     "compare_key": "count:people",
+     "context": {
+      "container": "vehicle"
+     },
+     "excerpt": "The vehicle contained two people.",
+     "sentence_index": 1,
+     "char_start": 98,
+     "char_end": 108,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "4e9c3966ce04",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "category": "time",
+     "subject": "blue car entered (Sunrise Parking Area)",
+     "attribute": "time",
+     "value": "6:00 PM",
+     "normalized_value": "18:00",
+     "compare_key": "time:enter:vehicle",
+     "context": {
+      "approximate": false,
+      "event": "enter:vehicle"
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "f912b26245ed",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "16 December 2026",
+     "normalized_value": "2026-12-16",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 14,
+     "char_end": 30,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "4870bd0e8459",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "category": "object",
+     "subject": "vehicle",
+     "attribute": "colour",
+     "value": "blue car",
+     "normalized_value": "blue",
+     "compare_key": "colour:vehicle",
+     "context": {
+      "noun": "car"
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 34,
+     "char_end": 42,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "14dab4af90f6",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "category": "action",
+     "subject": "blue car",
+     "attribute": "action",
+     "value": "blue car entered (Sunrise Parking Area)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:vehicle",
+     "context": {
+      "event": "enter:vehicle",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 43,
+     "char_end": 50,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "56cc770ef902",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "category": "location",
+     "subject": "named place",
+     "attribute": "location",
+     "value": "Sunrise Parking Area",
+     "normalized_value": "sunrise parking area",
+     "compare_key": null,
+     "context": {
+      "proper": true
+     },
+     "excerpt": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area.",
+     "sentence_index": 0,
+     "char_start": 55,
+     "char_end": 75,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "410175851747",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "category": "quantity",
+     "subject": "people",
+     "attribute": "count",
+     "value": "Two people",
+     "normalized_value": "2",
+     "compare_key": "count:people",
+     "context": {
+      "container": "vehicle"
+     },
+     "excerpt": "Two people were inside the car.",
+     "sentence_index": 1,
+     "char_start": 77,
+     "char_end": 87,
+     "confidence": 0.9,
+     "source": "rules"
+    }
+   ],
+   "events": [
+    {
+     "id": "5de09dded78f",
+     "statement_id": "3dc278159863",
+     "witness_id": "6eccb2f3cc3e",
+     "action": "enter",
+     "entity": "vehicle",
+     "event_key": "enter:vehicle",
+     "description": "blue car entered (Sunrise Parking Area)",
+     "time": "18:00",
+     "date": "2026-12-16",
+     "location": "Sunrise Parking Area",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 6:00 PM on 16 December 2026, I saw a blue car enter the Sunrise Parking Area.",
+     "char_start": 49,
+     "char_end": 54
+    },
+    {
+     "id": "46fc422c5918",
+     "statement_id": "4f5fb5e7d3cb",
+     "witness_id": "5055fc0ae4c2",
+     "action": "enter",
+     "entity": "vehicle",
+     "event_key": "enter:vehicle",
+     "description": "blue car entered (Sunrise Parking Area)",
+     "time": "18:00",
+     "date": "2026-12-16",
+     "location": "Sunrise Parking Area",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "A blue car entered the Sunrise Parking Area at 6:00 PM on 16 December 2026.",
+     "char_start": 11,
+     "char_end": 18
+    },
+    {
+     "id": "8a08319b279d",
+     "statement_id": "f100674fff5a",
+     "witness_id": "b6972b25b9cf",
+     "action": "enter",
+     "entity": "vehicle",
+     "event_key": "enter:vehicle",
+     "description": "blue car entered (Sunrise Parking Area)",
+     "time": "18:00",
+     "date": "2026-12-16",
+     "location": "Sunrise Parking Area",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 6:00 PM on 16 December 2026, a blue car entered the Sunrise Parking Area.",
+     "char_start": 43,
+     "char_end": 50
+    }
+   ],
+   "findings": [],
+   "corroborated": [
+    {
+     "key": "date:incident",
+     "value": "2026-12-16",
+     "statements": 3
+    },
+    {
+     "key": "time:enter:vehicle",
+     "value": "18:00",
+     "statements": 3
+    },
+    {
+     "key": "action:enter:vehicle",
+     "value": "affirmed",
+     "statements": 3
+    },
+    {
+     "key": "colour:vehicle",
+     "value": "blue",
+     "statements": 3
+    },
+    {
+     "key": "count:people",
+     "value": "2",
+     "statements": 3
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "detail": {
+    "id": "CASE-002",
+    "title": "Missing Office Equipment",
+    "description": "Fictional report of laptops removed from an office storage room in the afternoon.",
+    "incident_date": "2026-12-17",
+    "location": "Horizon Office",
+    "status": "in_review",
+    "is_sample": true,
+    "created_at": "2026-12-19T17:38:33.668126Z",
+    "updated_at": "2026-12-19T17:38:33.683578Z",
+    "statement_count": 3,
+    "witness_count": 3,
+    "finding_count": 4,
+    "pending_count": 4,
+    "last_analysis": "2026-12-19T17:38:33.681518Z",
+    "witnesses": [
+     {
+      "id": "c390078bce99",
+      "label": "Witness A",
+      "role": "Receptionist"
+     },
+     {
+      "id": "ca9664dc5b05",
+      "label": "Witness B",
+      "role": "Office Assistant"
+     },
+     {
+      "id": "8f0589d6825a",
+      "label": "Witness C",
+      "role": "Manager"
+     }
+    ],
+    "statements": [
+     {
+      "id": "4ebc298e4011",
+      "witness_id": "c390078bce99",
+      "witness_label": "Witness A",
+      "witness_role": "Receptionist",
+      "text": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office. The person carried two laptops out of the storage room at 4:30 PM.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 154,
+      "created_at": "2026-12-19T17:38:33.669084Z"
+     },
+     {
+      "id": "c396f61ee21b",
+      "witness_id": "ca9664dc5b05",
+      "witness_label": "Witness B",
+      "witness_role": "Office Assistant",
+      "text": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office. The person carried four laptops out of the storage room at 4:30 PM.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 155,
+      "created_at": "2026-12-19T17:38:33.669790Z"
+     },
+     {
+      "id": "38442936061e",
+      "witness_id": "8f0589d6825a",
+      "witness_label": "Witness C",
+      "witness_role": "Manager",
+      "text": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office. At 4:30 PM, I saw two laptops being carried out of the storage room.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 163,
+      "created_at": "2026-12-19T17:38:33.670300Z"
+     }
+    ],
+    "history": [
+     {
+      "id": "2b636f7b16f7",
+      "started_at": "2026-12-19T17:38:33.672140Z",
+      "completed_at": "2026-12-19T17:38:33.681518Z",
+      "duration_ms": 10,
+      "provider": "rules",
+      "status": "completed",
+      "statements_count": 3,
+      "facts_count": 32,
+      "events_count": 6,
+      "findings_count": 4,
+      "message": "Analysis completed: 4 potential inconsistencies across 3 statements."
+     }
+    ],
+    "notes": []
+   },
+   "facts": [
+    {
+     "id": "ced4c1b372d9",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "time",
+     "subject": "person entered (office)",
+     "attribute": "time",
+     "value": "4:00 PM",
+     "normalized_value": "16:00",
+     "compare_key": "time:enter:person",
+     "context": {
+      "approximate": false,
+      "event": "enter:person"
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "7e4568fe61e9",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "17 December 2026",
+     "normalized_value": "2026-12-17",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "sentence_index": 0,
+     "char_start": 14,
+     "char_end": 30,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "711f6d89f646",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "person",
+     "subject": "person",
+     "attribute": "entity",
+     "value": "person",
+     "normalized_value": "person",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "sentence_index": 0,
+     "char_start": 44,
+     "char_end": 50,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "e03602d06361",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "object",
+     "subject": "jacket",
+     "attribute": "colour",
+     "value": "black jacket",
+     "normalized_value": "black",
+     "compare_key": "colour:jacket",
+     "context": {
+      "noun": "jacket",
+      "associated_with": "person"
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "sentence_index": 0,
+     "char_start": 61,
+     "char_end": 73,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "2132df70448b",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "action",
+     "subject": "person",
+     "attribute": "action",
+     "value": "person entered (office)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:person",
+     "context": {
+      "event": "enter:person",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "sentence_index": 0,
+     "char_start": 74,
+     "char_end": 82,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "6eacf8665d29",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "office",
+     "normalized_value": "office",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "sentence_index": 0,
+     "char_start": 87,
+     "char_end": 93,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "4100db86ef00",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "time",
+     "subject": "laptops carried out (storage room)",
+     "attribute": "time",
+     "value": "4:30 PM",
+     "normalized_value": "16:30",
+     "compare_key": "time:carry_out:laptop",
+     "context": {
+      "approximate": false,
+      "event": "carry_out:laptop"
+     },
+     "excerpt": "At 4:30 PM, I saw two laptops being carried out of the storage room.",
+     "sentence_index": 1,
+     "char_start": 98,
+     "char_end": 105,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "05b3796ebf13",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "quantity",
+     "subject": "laptop",
+     "attribute": "count",
+     "value": "two laptops",
+     "normalized_value": "2",
+     "compare_key": "count:laptop",
+     "context": {
+      "location": "storage room"
+     },
+     "excerpt": "At 4:30 PM, I saw two laptops being carried out of the storage room.",
+     "sentence_index": 1,
+     "char_start": 113,
+     "char_end": 124,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "b44dfb72198d",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "action",
+     "subject": "laptops",
+     "attribute": "action",
+     "value": "laptops carried out (storage room)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:carry_out:laptop",
+     "context": {
+      "event": "carry_out:laptop",
+      "action": "carry_out",
+      "self": false
+     },
+     "excerpt": "At 4:30 PM, I saw two laptops being carried out of the storage room.",
+     "sentence_index": 1,
+     "char_start": 131,
+     "char_end": 138,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "eb2433f6ebaa",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "storage room",
+     "normalized_value": "storage room",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "At 4:30 PM, I saw two laptops being carried out of the storage room.",
+     "sentence_index": 1,
+     "char_start": 150,
+     "char_end": 162,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "35f4ebdfd387",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "time",
+     "subject": "person entered (office)",
+     "attribute": "time",
+     "value": "4:00 PM",
+     "normalized_value": "16:00",
+     "compare_key": "time:enter:person",
+     "context": {
+      "approximate": false,
+      "event": "enter:person"
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "bcdae46e134a",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "17 December 2026",
+     "normalized_value": "2026-12-17",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 14,
+     "char_end": 30,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "6b696b88e2b5",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "person",
+     "subject": "person",
+     "attribute": "entity",
+     "value": "person",
+     "normalized_value": "person",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 40,
+     "char_end": 46,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "706dc8d29292",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "object",
+     "subject": "jacket",
+     "attribute": "colour",
+     "value": "black jacket",
+     "normalized_value": "black",
+     "compare_key": "colour:jacket",
+     "context": {
+      "noun": "jacket",
+      "associated_with": "person"
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 57,
+     "char_end": 69,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "d0d6fc2c9a41",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "action",
+     "subject": "person",
+     "attribute": "action",
+     "value": "person entered (office)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:person",
+     "context": {
+      "event": "enter:person",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 70,
+     "char_end": 75,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "b66fe05f54a0",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "office",
+     "normalized_value": "office",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 80,
+     "char_end": 86,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "e23debe326d6",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "person",
+     "subject": "person",
+     "attribute": "entity",
+     "value": "person",
+     "normalized_value": "person",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 92,
+     "char_end": 98,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "f04026a65a3f",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "action",
+     "subject": "laptops",
+     "attribute": "action",
+     "value": "laptops carried out (storage room)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:carry_out:laptop",
+     "context": {
+      "event": "carry_out:laptop",
+      "action": "carry_out",
+      "self": false
+     },
+     "excerpt": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 99,
+     "char_end": 106,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "7b1bbac05980",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "quantity",
+     "subject": "laptop",
+     "attribute": "count",
+     "value": "two laptops",
+     "normalized_value": "2",
+     "compare_key": "count:laptop",
+     "context": {
+      "location": "storage room"
+     },
+     "excerpt": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 107,
+     "char_end": 118,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "6e3d0fbdd219",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "storage room",
+     "normalized_value": "storage room",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 130,
+     "char_end": 142,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "4c31f587738a",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "category": "time",
+     "subject": "laptops carried out (storage room)",
+     "attribute": "time",
+     "value": "4:30 PM.",
+     "normalized_value": "16:30",
+     "compare_key": "time:carry_out:laptop",
+     "context": {
+      "approximate": false,
+      "event": "carry_out:laptop"
+     },
+     "excerpt": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 146,
+     "char_end": 154,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "8f565c41bbc2",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "time",
+     "subject": "person entered (office)",
+     "attribute": "time",
+     "value": "4:00 PM",
+     "normalized_value": "16:00",
+     "compare_key": "time:enter:person",
+     "context": {
+      "approximate": false,
+      "event": "enter:person"
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 10,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "46c4bc5e27d1",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "17 December 2026",
+     "normalized_value": "2026-12-17",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 14,
+     "char_end": 30,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "6b7fabb8f557",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "person",
+     "subject": "person",
+     "attribute": "entity",
+     "value": "person",
+     "normalized_value": "person",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 40,
+     "char_end": 46,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "40f30e0f88d4",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "object",
+     "subject": "jacket",
+     "attribute": "colour",
+     "value": "white jacket",
+     "normalized_value": "white",
+     "compare_key": "colour:jacket",
+     "context": {
+      "noun": "jacket",
+      "associated_with": "person"
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 57,
+     "char_end": 69,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "424877b8cff0",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "action",
+     "subject": "person",
+     "attribute": "action",
+     "value": "person entered (office)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:person",
+     "context": {
+      "event": "enter:person",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 70,
+     "char_end": 75,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "c7308fdbdbea",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "office",
+     "normalized_value": "office",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "sentence_index": 0,
+     "char_start": 80,
+     "char_end": 86,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "512acb9475da",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "person",
+     "subject": "person",
+     "attribute": "entity",
+     "value": "person",
+     "normalized_value": "person",
+     "compare_key": null,
+     "context": {},
+     "excerpt": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 92,
+     "char_end": 98,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "e56879fbb711",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "action",
+     "subject": "laptops",
+     "attribute": "action",
+     "value": "laptops carried out (storage room)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:carry_out:laptop",
+     "context": {
+      "event": "carry_out:laptop",
+      "action": "carry_out",
+      "self": false
+     },
+     "excerpt": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 99,
+     "char_end": 106,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "47f562e513f2",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "quantity",
+     "subject": "laptop",
+     "attribute": "count",
+     "value": "four laptops",
+     "normalized_value": "4",
+     "compare_key": "count:laptop",
+     "context": {
+      "location": "storage room"
+     },
+     "excerpt": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 107,
+     "char_end": 119,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "bbe76bbbf644",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "storage room",
+     "normalized_value": "storage room",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 131,
+     "char_end": 143,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "d58d0c4ac514",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "category": "time",
+     "subject": "laptops carried out (storage room)",
+     "attribute": "time",
+     "value": "4:30 PM.",
+     "normalized_value": "16:30",
+     "compare_key": "time:carry_out:laptop",
+     "context": {
+      "approximate": false,
+      "event": "carry_out:laptop"
+     },
+     "excerpt": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "sentence_index": 1,
+     "char_start": 147,
+     "char_end": 155,
+     "confidence": 0.95,
+     "source": "rules"
+    }
+   ],
+   "events": [
+    {
+     "id": "afd0853037c4",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "action": "enter",
+     "entity": "person",
+     "event_key": "enter:person",
+     "description": "person entered (office)",
+     "time": "16:00",
+     "date": "2026-12-17",
+     "location": "office",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "char_start": 74,
+     "char_end": 82
+    },
+    {
+     "id": "f023cc40a23d",
+     "statement_id": "38442936061e",
+     "witness_id": "8f0589d6825a",
+     "action": "carry_out",
+     "entity": "laptop",
+     "event_key": "carry_out:laptop",
+     "description": "laptops carried out (storage room)",
+     "time": "16:30",
+     "date": "2026-12-17",
+     "location": "storage room",
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 4:30 PM, I saw two laptops being carried out of the storage room.",
+     "char_start": 131,
+     "char_end": 138
+    },
+    {
+     "id": "b1b334dff675",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "action": "enter",
+     "entity": "person",
+     "event_key": "enter:person",
+     "description": "person entered (office)",
+     "time": "16:00",
+     "date": "2026-12-17",
+     "location": "office",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "char_start": 70,
+     "char_end": 75
+    },
+    {
+     "id": "2a34f6bbf254",
+     "statement_id": "4ebc298e4011",
+     "witness_id": "c390078bce99",
+     "action": "carry_out",
+     "entity": "laptop",
+     "event_key": "carry_out:laptop",
+     "description": "laptops carried out (storage room)",
+     "time": "16:30",
+     "date": "2026-12-17",
+     "location": "storage room",
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "char_start": 99,
+     "char_end": 106
+    },
+    {
+     "id": "6b2efaf4c136",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "action": "enter",
+     "entity": "person",
+     "event_key": "enter:person",
+     "description": "person entered (office)",
+     "time": "16:00",
+     "date": "2026-12-17",
+     "location": "office",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "char_start": 70,
+     "char_end": 75
+    },
+    {
+     "id": "766714ddb2ae",
+     "statement_id": "c396f61ee21b",
+     "witness_id": "ca9664dc5b05",
+     "action": "carry_out",
+     "entity": "laptop",
+     "event_key": "carry_out:laptop",
+     "description": "laptops carried out (storage room)",
+     "time": "16:30",
+     "date": "2026-12-17",
+     "location": "storage room",
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "char_start": 99,
+     "char_end": 106
+    }
+   ],
+   "findings": [
+    {
+     "id": "9b9ec9ceedf2f70d",
+     "code": "F-01",
+     "investigation_id": "CASE-002",
+     "category": "quantity",
+     "subject": "number of laptops",
+     "attribute": "count",
+     "witness_a_id": "c390078bce99",
+     "witness_b_id": "ca9664dc5b05",
+     "statement_a_id": "4ebc298e4011",
+     "statement_b_id": "c396f61ee21b",
+     "value_a": "2",
+     "value_b": "4",
+     "excerpt_a": "The person carried two laptops out of the storage room at 4:30 PM.",
+     "excerpt_b": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "spans_a": [
+      {
+       "start": 88,
+       "end": 154,
+       "kind": "sentence"
+      },
+      {
+       "start": 107,
+       "end": 118,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 88,
+       "end": 155,
+       "kind": "sentence"
+      },
+      {
+       "start": 107,
+       "end": 119,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "7b1bbac05980",
+      "47f562e513f2"
+     ],
+     "event_ids": [],
+     "explanation": "The statements report different numbers of laptops (near the storage room): 2 vs 4.",
+     "caveat": "Counts may differ if the witnesses observed at different moments or from different positions.",
+     "confidence": 0.86,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "efd89ca197023749",
+     "code": "F-02",
+     "investigation_id": "CASE-002",
+     "category": "quantity",
+     "subject": "number of laptops",
+     "attribute": "count",
+     "witness_a_id": "ca9664dc5b05",
+     "witness_b_id": "8f0589d6825a",
+     "statement_a_id": "c396f61ee21b",
+     "statement_b_id": "38442936061e",
+     "value_a": "4",
+     "value_b": "2",
+     "excerpt_a": "The person carried four laptops out of the storage room at 4:30 PM.",
+     "excerpt_b": "At 4:30 PM, I saw two laptops being carried out of the storage room.",
+     "spans_a": [
+      {
+       "start": 88,
+       "end": 155,
+       "kind": "sentence"
+      },
+      {
+       "start": 107,
+       "end": 119,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 95,
+       "end": 163,
+       "kind": "sentence"
+      },
+      {
+       "start": 113,
+       "end": 124,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "47f562e513f2",
+      "05b3796ebf13"
+     ],
+     "event_ids": [],
+     "explanation": "The statements report different numbers of laptops (near the storage room): 4 vs 2.",
+     "caveat": "Counts may differ if the witnesses observed at different moments or from different positions.",
+     "confidence": 0.86,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "a6953c04ba0487fe",
+     "code": "F-03",
+     "investigation_id": "CASE-002",
+     "category": "object",
+     "subject": "jacket colour",
+     "attribute": "colour",
+     "witness_a_id": "c390078bce99",
+     "witness_b_id": "ca9664dc5b05",
+     "statement_a_id": "4ebc298e4011",
+     "statement_b_id": "c396f61ee21b",
+     "value_a": "black jacket",
+     "value_b": "white jacket",
+     "excerpt_a": "At 4:00 PM on 17 December 2026, I saw a person wearing a black jacket enter the office.",
+     "excerpt_b": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "spans_a": [
+      {
+       "start": 0,
+       "end": 87,
+       "kind": "sentence"
+      },
+      {
+       "start": 57,
+       "end": 69,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 0,
+       "end": 87,
+       "kind": "sentence"
+      },
+      {
+       "start": 57,
+       "end": 69,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "706dc8d29292",
+      "40f30e0f88d4"
+     ],
+     "event_ids": [],
+     "explanation": "The jacket is described differently: \"black jacket\" vs \"white jacket\". Context link: both describe the person entry at 4:00 PM.",
+     "caveat": "The statements describe a person wearing a jacket. The engine does not assume this is the same individual \u2014 the match is based only on shared context (both describe the person entry at 4:00 PM).",
+     "confidence": 0.67,
+     "confidence_label": "Medium",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "67669ec85d3b0bca",
+     "code": "F-04",
+     "investigation_id": "CASE-002",
+     "category": "object",
+     "subject": "jacket colour",
+     "attribute": "colour",
+     "witness_a_id": "ca9664dc5b05",
+     "witness_b_id": "8f0589d6825a",
+     "statement_a_id": "c396f61ee21b",
+     "statement_b_id": "38442936061e",
+     "value_a": "white jacket",
+     "value_b": "black jacket",
+     "excerpt_a": "At 4:00 PM on 17 December 2026, I saw a person wearing a white jacket enter the office.",
+     "excerpt_b": "At 4:00 PM on 17 December 2026, I noticed a person wearing a black jacket entering the office.",
+     "spans_a": [
+      {
+       "start": 0,
+       "end": 87,
+       "kind": "sentence"
+      },
+      {
+       "start": 57,
+       "end": 69,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 0,
+       "end": 94,
+       "kind": "sentence"
+      },
+      {
+       "start": 61,
+       "end": 73,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "40f30e0f88d4",
+      "e03602d06361"
+     ],
+     "event_ids": [],
+     "explanation": "The jacket is described differently: \"white jacket\" vs \"black jacket\". Context link: both describe the person entry at 4:00 PM.",
+     "caveat": "The statements describe a person wearing a jacket. The engine does not assume this is the same individual \u2014 the match is based only on shared context (both describe the person entry at 4:00 PM).",
+     "confidence": 0.67,
+     "confidence_label": "Medium",
+     "review_status": "pending",
+     "notes": []
+    }
+   ],
+   "corroborated": [
+    {
+     "key": "date:incident",
+     "value": "2026-12-17",
+     "statements": 3
+    },
+    {
+     "key": "time:enter:person",
+     "value": "16:00",
+     "statements": 3
+    },
+    {
+     "key": "action:enter:person",
+     "value": "affirmed",
+     "statements": 3
+    },
+    {
+     "key": "time:carry_out:laptop",
+     "value": "16:30",
+     "statements": 3
+    },
+    {
+     "key": "action:carry_out:laptop",
+     "value": "affirmed",
+     "statements": 3
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "detail": {
+    "id": "CASE-001",
+    "title": "Warehouse Incident",
+    "description": "Fictional incident at a warehouse involving a red delivery van entering the main gate in the evening.",
+    "incident_date": "2026-12-18",
+    "location": "Greenfield Warehouse",
+    "status": "in_review",
+    "is_sample": true,
+    "created_at": "2026-12-19T17:38:33.582037Z",
+    "updated_at": "2026-12-19T17:38:33.658388Z",
+    "statement_count": 3,
+    "witness_count": 3,
+    "finding_count": 6,
+    "pending_count": 6,
+    "last_analysis": "2026-12-19T17:38:33.654691Z",
+    "witnesses": [
+     {
+      "id": "7fc881617af7",
+      "label": "Witness A",
+      "role": "Security Guard"
+     },
+     {
+      "id": "bd812a3e0ce9",
+      "label": "Witness B",
+      "role": "Warehouse Employee"
+     },
+     {
+      "id": "83c49a441b08",
+      "label": "Witness C",
+      "role": "Delivery Supervisor"
+     }
+    ],
+    "statements": [
+     {
+      "id": "776e1bc846a9",
+      "witness_id": "7fc881617af7",
+      "witness_label": "Witness A",
+      "witness_role": "Security Guard",
+      "text": "I was on duty at Greenfield Warehouse on 18 December 2026. At 8:00 PM, a red delivery van entered the main gate. I noticed three people standing near the loading area. The warehouse door was open when the van arrived. I left the security cabin at 9:00 PM.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 255,
+      "created_at": "2026-12-19T17:38:33.583915Z"
+     },
+     {
+      "id": "8cfe77a27fc3",
+      "witness_id": "bd812a3e0ce9",
+      "witness_label": "Witness B",
+      "witness_role": "Warehouse Employee",
+      "text": "On 18 December 2026, I was working at Greenfield Warehouse. The red delivery van entered the main gate at 10:00 PM. I noticed five people standing near the loading area. The warehouse door was closed when the van arrived. I left the warehouse at 11:00 PM.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 255,
+      "created_at": "2026-12-19T17:38:33.584787Z"
+     },
+     {
+      "id": "8d97989fe0cd",
+      "witness_id": "83c49a441b08",
+      "witness_label": "Witness C",
+      "witness_role": "Delivery Supervisor",
+      "text": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM. There were three people near the loading area. The warehouse door was open when the van arrived. I completed my shift at 9:30 PM.",
+      "source_type": "manual",
+      "filename": null,
+      "char_count": 216,
+      "created_at": "2026-12-19T17:38:33.585340Z"
+     }
+    ],
+    "history": [
+     {
+      "id": "d016a1ec39bc",
+      "started_at": "2026-12-19T17:38:33.589878Z",
+      "completed_at": "2026-12-19T17:38:33.654691Z",
+      "duration_ms": 66,
+      "provider": "rules",
+      "status": "completed",
+      "statements_count": 3,
+      "facts_count": 37,
+      "events_count": 9,
+      "findings_count": 6,
+      "message": "Analysis completed: 6 potential inconsistencies across 3 statements."
+     }
+    ],
+    "notes": []
+   },
+   "facts": [
+    {
+     "id": "c938cc89a937",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "location",
+     "subject": "named place",
+     "attribute": "location",
+     "value": "Greenfield Warehouse",
+     "normalized_value": "greenfield warehouse",
+     "compare_key": null,
+     "context": {
+      "proper": true
+     },
+     "excerpt": "I was on duty at Greenfield Warehouse on 18 December 2026.",
+     "sentence_index": 0,
+     "char_start": 17,
+     "char_end": 37,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "74f802cfa3b9",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "18 December 2026",
+     "normalized_value": "2026-12-18",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "I was on duty at Greenfield Warehouse on 18 December 2026.",
+     "sentence_index": 0,
+     "char_start": 41,
+     "char_end": 57,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "6063629e11e6",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "time",
+     "subject": "red delivery van entered (main gate)",
+     "attribute": "time",
+     "value": "8:00 PM",
+     "normalized_value": "20:00",
+     "compare_key": "time:enter:vehicle",
+     "context": {
+      "approximate": false,
+      "event": "enter:vehicle"
+     },
+     "excerpt": "At 8:00 PM, a red delivery van entered the main gate.",
+     "sentence_index": 1,
+     "char_start": 62,
+     "char_end": 69,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "0ecd1603bbb6",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "object",
+     "subject": "vehicle",
+     "attribute": "colour",
+     "value": "red delivery van",
+     "normalized_value": "red",
+     "compare_key": "colour:vehicle",
+     "context": {
+      "noun": "van"
+     },
+     "excerpt": "At 8:00 PM, a red delivery van entered the main gate.",
+     "sentence_index": 1,
+     "char_start": 73,
+     "char_end": 89,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "4ceb7aa5c9f5",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "action",
+     "subject": "red delivery van",
+     "attribute": "action",
+     "value": "red delivery van entered (main gate)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:vehicle",
+     "context": {
+      "event": "enter:vehicle",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "At 8:00 PM, a red delivery van entered the main gate.",
+     "sentence_index": 1,
+     "char_start": 90,
+     "char_end": 97,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "b1838877670f",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "main gate",
+     "normalized_value": "main gate",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "At 8:00 PM, a red delivery van entered the main gate.",
+     "sentence_index": 1,
+     "char_start": 102,
+     "char_end": 111,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "56787d704453",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "quantity",
+     "subject": "people",
+     "attribute": "count",
+     "value": "three people",
+     "normalized_value": "3",
+     "compare_key": "count:people",
+     "context": {
+      "location": "loading area"
+     },
+     "excerpt": "I noticed three people standing near the loading area.",
+     "sentence_index": 2,
+     "char_start": 123,
+     "char_end": 135,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "d38c8da3995f",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "loading area",
+     "normalized_value": "loading area",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "I noticed three people standing near the loading area.",
+     "sentence_index": 2,
+     "char_start": 154,
+     "char_end": 166,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "d432ecc3a135",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "state",
+     "subject": "door",
+     "attribute": "status",
+     "value": "warehouse door was open",
+     "normalized_value": "open",
+     "compare_key": "state:door",
+     "context": {
+      "phrase": "warehouse door",
+      "reference_event": "arrive:vehicle",
+      "reference_text": "when the van arrived"
+     },
+     "excerpt": "The warehouse door was open when the van arrived.",
+     "sentence_index": 3,
+     "char_start": 172,
+     "char_end": 195,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "b74dc77b6cfc",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "action",
+     "subject": "van",
+     "attribute": "action",
+     "value": "van arrived",
+     "normalized_value": "affirmed",
+     "compare_key": "action:arrive:vehicle",
+     "context": {
+      "event": "arrive:vehicle",
+      "action": "arrive",
+      "self": false
+     },
+     "excerpt": "The warehouse door was open when the van arrived.",
+     "sentence_index": 3,
+     "char_start": 209,
+     "char_end": 216,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "7bc140471a58",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "action",
+     "subject": "witness (self)",
+     "attribute": "action",
+     "value": "Witness left (security cabin)",
+     "normalized_value": "affirmed",
+     "compare_key": null,
+     "context": {
+      "event": "self:leave",
+      "action": "leave",
+      "self": true
+     },
+     "excerpt": "I left the security cabin at 9:00 PM.",
+     "sentence_index": 4,
+     "char_start": 220,
+     "char_end": 224,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "cd3d3860d77a",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "security cabin",
+     "normalized_value": "security cabin",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "I left the security cabin at 9:00 PM.",
+     "sentence_index": 4,
+     "char_start": 229,
+     "char_end": 243,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "5c848f4d92c6",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "category": "time",
+     "subject": "Witness left (security cabin)",
+     "attribute": "time",
+     "value": "9:00 PM.",
+     "normalized_value": "21:00",
+     "compare_key": null,
+     "context": {
+      "approximate": false,
+      "event": "self:leave"
+     },
+     "excerpt": "I left the security cabin at 9:00 PM.",
+     "sentence_index": 4,
+     "char_start": 247,
+     "char_end": 255,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "6b52cd1736cb",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "18 December 2026",
+     "normalized_value": "2026-12-18",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "On 18 December 2026, I was working at Greenfield Warehouse.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 19,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "1b88670c1faa",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "location",
+     "subject": "named place",
+     "attribute": "location",
+     "value": "Greenfield Warehouse",
+     "normalized_value": "greenfield warehouse",
+     "compare_key": null,
+     "context": {
+      "proper": true
+     },
+     "excerpt": "On 18 December 2026, I was working at Greenfield Warehouse.",
+     "sentence_index": 0,
+     "char_start": 38,
+     "char_end": 58,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "539c995cefa7",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "object",
+     "subject": "vehicle",
+     "attribute": "colour",
+     "value": "red delivery van",
+     "normalized_value": "red",
+     "compare_key": "colour:vehicle",
+     "context": {
+      "noun": "van"
+     },
+     "excerpt": "The red delivery van entered the main gate at 10:00 PM.",
+     "sentence_index": 1,
+     "char_start": 64,
+     "char_end": 80,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "89022762c640",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "action",
+     "subject": "red delivery van",
+     "attribute": "action",
+     "value": "red delivery van entered (main gate)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:vehicle",
+     "context": {
+      "event": "enter:vehicle",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "The red delivery van entered the main gate at 10:00 PM.",
+     "sentence_index": 1,
+     "char_start": 81,
+     "char_end": 88,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "8a89059f9b62",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "main gate",
+     "normalized_value": "main gate",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "The red delivery van entered the main gate at 10:00 PM.",
+     "sentence_index": 1,
+     "char_start": 93,
+     "char_end": 102,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "6d85eecc29c2",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "time",
+     "subject": "red delivery van entered (main gate)",
+     "attribute": "time",
+     "value": "10:00 PM.",
+     "normalized_value": "22:00",
+     "compare_key": "time:enter:vehicle",
+     "context": {
+      "approximate": false,
+      "event": "enter:vehicle"
+     },
+     "excerpt": "The red delivery van entered the main gate at 10:00 PM.",
+     "sentence_index": 1,
+     "char_start": 106,
+     "char_end": 115,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "7857efee445c",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "quantity",
+     "subject": "people",
+     "attribute": "count",
+     "value": "five people",
+     "normalized_value": "5",
+     "compare_key": "count:people",
+     "context": {
+      "location": "loading area"
+     },
+     "excerpt": "I noticed five people standing near the loading area.",
+     "sentence_index": 2,
+     "char_start": 126,
+     "char_end": 137,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "c50874361582",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "loading area",
+     "normalized_value": "loading area",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "I noticed five people standing near the loading area.",
+     "sentence_index": 2,
+     "char_start": 156,
+     "char_end": 168,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "380498fec396",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "state",
+     "subject": "door",
+     "attribute": "status",
+     "value": "warehouse door was closed",
+     "normalized_value": "closed",
+     "compare_key": "state:door",
+     "context": {
+      "phrase": "warehouse door",
+      "reference_event": "arrive:vehicle",
+      "reference_text": "when the van arrived"
+     },
+     "excerpt": "The warehouse door was closed when the van arrived.",
+     "sentence_index": 3,
+     "char_start": 174,
+     "char_end": 199,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "630299b6f485",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "action",
+     "subject": "van",
+     "attribute": "action",
+     "value": "van arrived",
+     "normalized_value": "affirmed",
+     "compare_key": "action:arrive:vehicle",
+     "context": {
+      "event": "arrive:vehicle",
+      "action": "arrive",
+      "self": false
+     },
+     "excerpt": "The warehouse door was closed when the van arrived.",
+     "sentence_index": 3,
+     "char_start": 213,
+     "char_end": 220,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "45c16c48a2d1",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "action",
+     "subject": "witness (self)",
+     "attribute": "action",
+     "value": "Witness left (warehouse)",
+     "normalized_value": "affirmed",
+     "compare_key": null,
+     "context": {
+      "event": "self:leave",
+      "action": "leave",
+      "self": true
+     },
+     "excerpt": "I left the warehouse at 11:00 PM.",
+     "sentence_index": 4,
+     "char_start": 224,
+     "char_end": 228,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "c09183593d28",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "warehouse",
+     "normalized_value": "warehouse",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "I left the warehouse at 11:00 PM.",
+     "sentence_index": 4,
+     "char_start": 233,
+     "char_end": 242,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "3867f8d25748",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "category": "time",
+     "subject": "Witness left (warehouse)",
+     "attribute": "time",
+     "value": "11:00 PM.",
+     "normalized_value": "23:00",
+     "compare_key": null,
+     "context": {
+      "approximate": false,
+      "event": "self:leave"
+     },
+     "excerpt": "I left the warehouse at 11:00 PM.",
+     "sentence_index": 4,
+     "char_start": 246,
+     "char_end": 255,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "f7e3fd0a8006",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "date",
+     "subject": "incident",
+     "attribute": "date",
+     "value": "18 December 2026",
+     "normalized_value": "2026-12-18",
+     "compare_key": "date:incident",
+     "context": {},
+     "excerpt": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "sentence_index": 0,
+     "char_start": 3,
+     "char_end": 19,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "5d362dc1e7bd",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "object",
+     "subject": "vehicle",
+     "attribute": "colour",
+     "value": "red delivery van",
+     "normalized_value": "red",
+     "compare_key": "colour:vehicle",
+     "context": {
+      "noun": "van"
+     },
+     "excerpt": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "sentence_index": 0,
+     "char_start": 31,
+     "char_end": 47,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "95858fa59960",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "action",
+     "subject": "red delivery van",
+     "attribute": "action",
+     "value": "red delivery van entered (Greenfield Warehouse)",
+     "normalized_value": "affirmed",
+     "compare_key": "action:enter:vehicle",
+     "context": {
+      "event": "enter:vehicle",
+      "action": "enter",
+      "self": false
+     },
+     "excerpt": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "sentence_index": 0,
+     "char_start": 48,
+     "char_end": 53,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "bbb575712c72",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "location",
+     "subject": "named place",
+     "attribute": "location",
+     "value": "Greenfield Warehouse",
+     "normalized_value": "greenfield warehouse",
+     "compare_key": null,
+     "context": {
+      "proper": true
+     },
+     "excerpt": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "sentence_index": 0,
+     "char_start": 54,
+     "char_end": 74,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "ed03b75d3e8e",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "time",
+     "subject": "red delivery van entered (Greenfield Warehouse)",
+     "attribute": "time",
+     "value": "8:00 PM.",
+     "normalized_value": "20:00",
+     "compare_key": "time:enter:vehicle",
+     "context": {
+      "approximate": false,
+      "event": "enter:vehicle"
+     },
+     "excerpt": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "sentence_index": 0,
+     "char_start": 78,
+     "char_end": 86,
+     "confidence": 0.95,
+     "source": "rules"
+    },
+    {
+     "id": "788bb9079f88",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "quantity",
+     "subject": "people",
+     "attribute": "count",
+     "value": "three people",
+     "normalized_value": "3",
+     "compare_key": "count:people",
+     "context": {
+      "location": "loading area"
+     },
+     "excerpt": "There were three people near the loading area.",
+     "sentence_index": 1,
+     "char_start": 98,
+     "char_end": 110,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "81b4687d7e15",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "location",
+     "subject": "place",
+     "attribute": "location",
+     "value": "loading area",
+     "normalized_value": "loading area",
+     "compare_key": null,
+     "context": {
+      "proper": false
+     },
+     "excerpt": "There were three people near the loading area.",
+     "sentence_index": 1,
+     "char_start": 120,
+     "char_end": 132,
+     "confidence": 0.8,
+     "source": "rules"
+    },
+    {
+     "id": "547ce3b378b9",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "state",
+     "subject": "door",
+     "attribute": "status",
+     "value": "warehouse door was open",
+     "normalized_value": "open",
+     "compare_key": "state:door",
+     "context": {
+      "phrase": "warehouse door",
+      "reference_event": "arrive:vehicle",
+      "reference_text": "when the van arrived"
+     },
+     "excerpt": "The warehouse door was open when the van arrived.",
+     "sentence_index": 2,
+     "char_start": 138,
+     "char_end": 161,
+     "confidence": 0.9,
+     "source": "rules"
+    },
+    {
+     "id": "26b595f5d5bd",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "action",
+     "subject": "van",
+     "attribute": "action",
+     "value": "van arrived",
+     "normalized_value": "affirmed",
+     "compare_key": "action:arrive:vehicle",
+     "context": {
+      "event": "arrive:vehicle",
+      "action": "arrive",
+      "self": false
+     },
+     "excerpt": "The warehouse door was open when the van arrived.",
+     "sentence_index": 2,
+     "char_start": 175,
+     "char_end": 182,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "08ec61ace9df",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "action",
+     "subject": "witness (self)",
+     "attribute": "action",
+     "value": "Witness completed shift",
+     "normalized_value": "affirmed",
+     "compare_key": null,
+     "context": {
+      "event": "self:end_shift",
+      "action": "end_shift",
+      "self": true
+     },
+     "excerpt": "I completed my shift at 9:30 PM.",
+     "sentence_index": 3,
+     "char_start": 186,
+     "char_end": 204,
+     "confidence": 0.85,
+     "source": "rules"
+    },
+    {
+     "id": "461cc5c2ba37",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "category": "time",
+     "subject": "Witness completed shift",
+     "attribute": "time",
+     "value": "9:30 PM.",
+     "normalized_value": "21:30",
+     "compare_key": null,
+     "context": {
+      "approximate": false,
+      "event": "self:end_shift"
+     },
+     "excerpt": "I completed my shift at 9:30 PM.",
+     "sentence_index": 3,
+     "char_start": 208,
+     "char_end": 216,
+     "confidence": 0.95,
+     "source": "rules"
+    }
+   ],
+   "events": [
+    {
+     "id": "b8f0e4d1c35d",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "action": "enter",
+     "entity": "vehicle",
+     "event_key": "enter:vehicle",
+     "description": "red delivery van entered (main gate)",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "location": "main gate",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "At 8:00 PM, a red delivery van entered the main gate.",
+     "char_start": 90,
+     "char_end": 97
+    },
+    {
+     "id": "b3f729c31282",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "action": "arrive",
+     "entity": "vehicle",
+     "event_key": "arrive:vehicle",
+     "description": "van arrived",
+     "time": null,
+     "date": "2026-12-18",
+     "location": null,
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "The warehouse door was open when the van arrived.",
+     "char_start": 209,
+     "char_end": 216
+    },
+    {
+     "id": "89adfb2cbb89",
+     "statement_id": "776e1bc846a9",
+     "witness_id": "7fc881617af7",
+     "action": "leave",
+     "entity": "self",
+     "event_key": "self:leave",
+     "description": "Witness left (security cabin)",
+     "time": "21:00",
+     "date": "2026-12-18",
+     "location": "security cabin",
+     "sequence_index": 2,
+     "is_self": true,
+     "negated": false,
+     "excerpt": "I left the security cabin at 9:00 PM.",
+     "char_start": 220,
+     "char_end": 224
+    },
+    {
+     "id": "1a91619cd741",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "action": "enter",
+     "entity": "vehicle",
+     "event_key": "enter:vehicle",
+     "description": "red delivery van entered (main gate)",
+     "time": "22:00",
+     "date": "2026-12-18",
+     "location": "main gate",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "The red delivery van entered the main gate at 10:00 PM.",
+     "char_start": 81,
+     "char_end": 88
+    },
+    {
+     "id": "bd8ea4bb76a0",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "action": "arrive",
+     "entity": "vehicle",
+     "event_key": "arrive:vehicle",
+     "description": "van arrived",
+     "time": null,
+     "date": "2026-12-18",
+     "location": null,
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "The warehouse door was closed when the van arrived.",
+     "char_start": 213,
+     "char_end": 220
+    },
+    {
+     "id": "dc405968f1ec",
+     "statement_id": "8cfe77a27fc3",
+     "witness_id": "bd812a3e0ce9",
+     "action": "leave",
+     "entity": "self",
+     "event_key": "self:leave",
+     "description": "Witness left (warehouse)",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "location": "warehouse",
+     "sequence_index": 2,
+     "is_self": true,
+     "negated": false,
+     "excerpt": "I left the warehouse at 11:00 PM.",
+     "char_start": 224,
+     "char_end": 228
+    },
+    {
+     "id": "eb9a4a11ba78",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "action": "enter",
+     "entity": "vehicle",
+     "event_key": "enter:vehicle",
+     "description": "red delivery van entered (Greenfield Warehouse)",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "location": "Greenfield Warehouse",
+     "sequence_index": 0,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "char_start": 48,
+     "char_end": 53
+    },
+    {
+     "id": "0cba0fbb40fb",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "action": "arrive",
+     "entity": "vehicle",
+     "event_key": "arrive:vehicle",
+     "description": "van arrived",
+     "time": null,
+     "date": "2026-12-18",
+     "location": null,
+     "sequence_index": 1,
+     "is_self": false,
+     "negated": false,
+     "excerpt": "The warehouse door was open when the van arrived.",
+     "char_start": 175,
+     "char_end": 182
+    },
+    {
+     "id": "c626f626272a",
+     "statement_id": "8d97989fe0cd",
+     "witness_id": "83c49a441b08",
+     "action": "end_shift",
+     "entity": "self",
+     "event_key": "self:end_shift",
+     "description": "Witness completed shift",
+     "time": "21:30",
+     "date": "2026-12-18",
+     "location": null,
+     "sequence_index": 2,
+     "is_self": true,
+     "negated": false,
+     "excerpt": "I completed my shift at 9:30 PM.",
+     "char_start": 186,
+     "char_end": 204
+    }
+   ],
+   "findings": [
+    {
+     "id": "840bc38eb7707fb5",
+     "code": "F-01",
+     "investigation_id": "CASE-001",
+     "category": "time",
+     "subject": "vehicle entry",
+     "attribute": "time",
+     "witness_a_id": "7fc881617af7",
+     "witness_b_id": "bd812a3e0ce9",
+     "statement_a_id": "776e1bc846a9",
+     "statement_b_id": "8cfe77a27fc3",
+     "value_a": "8:00 PM",
+     "value_b": "10:00 PM",
+     "excerpt_a": "At 8:00 PM, a red delivery van entered the main gate.",
+     "excerpt_b": "The red delivery van entered the main gate at 10:00 PM.",
+     "spans_a": [
+      {
+       "start": 59,
+       "end": 112,
+       "kind": "sentence"
+      },
+      {
+       "start": 62,
+       "end": 69,
+       "kind": "value"
+      },
+      {
+       "start": 59,
+       "end": 112,
+       "kind": "sentence"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 60,
+       "end": 115,
+       "kind": "sentence"
+      },
+      {
+       "start": 106,
+       "end": 115,
+       "kind": "value"
+      },
+      {
+       "start": 60,
+       "end": 115,
+       "kind": "sentence"
+      }
+     ],
+     "fact_ids": [
+      "6063629e11e6",
+      "6d85eecc29c2"
+     ],
+     "event_ids": [
+      "b8f0e4d1c35d",
+      "1a91619cd741"
+     ],
+     "explanation": "Both statements describe the vehicle entry (\"red delivery van entered (main gate)\") but state different times: 8:00 PM vs 10:00 PM \u2014 2 hours apart.",
+     "caveat": "The difference may reflect a separate occurrence or a different observation moment. Confirm both statements refer to the same event.",
+     "confidence": 0.88,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "16b65a5b8453d26b",
+     "code": "F-02",
+     "investigation_id": "CASE-001",
+     "category": "time",
+     "subject": "vehicle entry",
+     "attribute": "time",
+     "witness_a_id": "bd812a3e0ce9",
+     "witness_b_id": "83c49a441b08",
+     "statement_a_id": "8cfe77a27fc3",
+     "statement_b_id": "8d97989fe0cd",
+     "value_a": "10:00 PM",
+     "value_b": "8:00 PM",
+     "excerpt_a": "The red delivery van entered the main gate at 10:00 PM.",
+     "excerpt_b": "On 18 December 2026, I saw the red delivery van enter Greenfield Warehouse at 8:00 PM.",
+     "spans_a": [
+      {
+       "start": 60,
+       "end": 115,
+       "kind": "sentence"
+      },
+      {
+       "start": 106,
+       "end": 115,
+       "kind": "value"
+      },
+      {
+       "start": 60,
+       "end": 115,
+       "kind": "sentence"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 0,
+       "end": 86,
+       "kind": "sentence"
+      },
+      {
+       "start": 78,
+       "end": 86,
+       "kind": "value"
+      },
+      {
+       "start": 0,
+       "end": 86,
+       "kind": "sentence"
+      }
+     ],
+     "fact_ids": [
+      "6d85eecc29c2",
+      "ed03b75d3e8e"
+     ],
+     "event_ids": [
+      "1a91619cd741",
+      "eb9a4a11ba78"
+     ],
+     "explanation": "Both statements describe the vehicle entry (\"red delivery van entered (main gate)\") but state different times: 10:00 PM vs 8:00 PM \u2014 2 hours apart.",
+     "caveat": "The difference may reflect a separate occurrence or a different observation moment. Confirm both statements refer to the same event.",
+     "confidence": 0.88,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "52689a3d66d2b1e8",
+     "code": "F-03",
+     "investigation_id": "CASE-001",
+     "category": "quantity",
+     "subject": "number of people",
+     "attribute": "count",
+     "witness_a_id": "7fc881617af7",
+     "witness_b_id": "bd812a3e0ce9",
+     "statement_a_id": "776e1bc846a9",
+     "statement_b_id": "8cfe77a27fc3",
+     "value_a": "3",
+     "value_b": "5",
+     "excerpt_a": "I noticed three people standing near the loading area.",
+     "excerpt_b": "I noticed five people standing near the loading area.",
+     "spans_a": [
+      {
+       "start": 113,
+       "end": 167,
+       "kind": "sentence"
+      },
+      {
+       "start": 123,
+       "end": 135,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 116,
+       "end": 169,
+       "kind": "sentence"
+      },
+      {
+       "start": 126,
+       "end": 137,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "56787d704453",
+      "7857efee445c"
+     ],
+     "event_ids": [],
+     "explanation": "The statements report different numbers of people (near the loading area): 3 vs 5.",
+     "caveat": "Counts may differ if the witnesses observed at different moments or from different positions.",
+     "confidence": 0.86,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "ffdf1afeadb643ef",
+     "code": "F-04",
+     "investigation_id": "CASE-001",
+     "category": "quantity",
+     "subject": "number of people",
+     "attribute": "count",
+     "witness_a_id": "bd812a3e0ce9",
+     "witness_b_id": "83c49a441b08",
+     "statement_a_id": "8cfe77a27fc3",
+     "statement_b_id": "8d97989fe0cd",
+     "value_a": "5",
+     "value_b": "3",
+     "excerpt_a": "I noticed five people standing near the loading area.",
+     "excerpt_b": "There were three people near the loading area.",
+     "spans_a": [
+      {
+       "start": 116,
+       "end": 169,
+       "kind": "sentence"
+      },
+      {
+       "start": 126,
+       "end": 137,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 87,
+       "end": 133,
+       "kind": "sentence"
+      },
+      {
+       "start": 98,
+       "end": 110,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "7857efee445c",
+      "788bb9079f88"
+     ],
+     "event_ids": [],
+     "explanation": "The statements report different numbers of people (near the loading area): 5 vs 3.",
+     "caveat": "Counts may differ if the witnesses observed at different moments or from different positions.",
+     "confidence": 0.86,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "a1e105c804190ad7",
+     "code": "F-05",
+     "investigation_id": "CASE-001",
+     "category": "state",
+     "subject": "warehouse door status",
+     "attribute": "status",
+     "witness_a_id": "7fc881617af7",
+     "witness_b_id": "bd812a3e0ce9",
+     "statement_a_id": "776e1bc846a9",
+     "statement_b_id": "8cfe77a27fc3",
+     "value_a": "open",
+     "value_b": "closed",
+     "excerpt_a": "The warehouse door was open when the van arrived.",
+     "excerpt_b": "The warehouse door was closed when the van arrived.",
+     "spans_a": [
+      {
+       "start": 168,
+       "end": 217,
+       "kind": "sentence"
+      },
+      {
+       "start": 172,
+       "end": 195,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 170,
+       "end": 221,
+       "kind": "sentence"
+      },
+      {
+       "start": 174,
+       "end": 199,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "d432ecc3a135",
+      "380498fec396"
+     ],
+     "event_ids": [],
+     "explanation": "The statements describe the warehouse door as \"open\" vs \"closed\" at the moment of the vehicle arrival.",
+     "caveat": "Both statements describe the same reference moment.",
+     "confidence": 0.85,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    },
+    {
+     "id": "b0231ac7b6aaa841",
+     "code": "F-06",
+     "investigation_id": "CASE-001",
+     "category": "state",
+     "subject": "warehouse door status",
+     "attribute": "status",
+     "witness_a_id": "bd812a3e0ce9",
+     "witness_b_id": "83c49a441b08",
+     "statement_a_id": "8cfe77a27fc3",
+     "statement_b_id": "8d97989fe0cd",
+     "value_a": "closed",
+     "value_b": "open",
+     "excerpt_a": "The warehouse door was closed when the van arrived.",
+     "excerpt_b": "The warehouse door was open when the van arrived.",
+     "spans_a": [
+      {
+       "start": 170,
+       "end": 221,
+       "kind": "sentence"
+      },
+      {
+       "start": 174,
+       "end": 199,
+       "kind": "value"
+      }
+     ],
+     "spans_b": [
+      {
+       "start": 134,
+       "end": 183,
+       "kind": "sentence"
+      },
+      {
+       "start": 138,
+       "end": 161,
+       "kind": "value"
+      }
+     ],
+     "fact_ids": [
+      "380498fec396",
+      "547ce3b378b9"
+     ],
+     "event_ids": [],
+     "explanation": "The statements describe the warehouse door as \"closed\" vs \"open\" at the moment of the vehicle arrival.",
+     "caveat": "Both statements describe the same reference moment.",
+     "confidence": 0.85,
+     "confidence_label": "High",
+     "review_status": "pending",
+     "notes": []
+    }
+   ],
+   "corroborated": [
+    {
+     "key": "date:incident",
+     "value": "2026-12-18",
+     "statements": 3
+    },
+    {
+     "key": "action:enter:vehicle",
+     "value": "affirmed",
+     "statements": 3
+    },
+    {
+     "key": "colour:vehicle",
+     "value": "red",
+     "statements": 3
+    },
+    {
+     "key": "action:arrive:vehicle",
+     "value": "affirmed",
+     "statements": 3
+    }
+   ],
+   "gaps": []
+  }
+ ]
+}
