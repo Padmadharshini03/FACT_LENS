@@ -68,23 +68,7 @@ server-side storage and multi-user collaboration. Transcripts and video observat
 
 ---
 
-## Deploy to Vercel
 
-The app is a static Vite build — no backend, database or environment variables.
-
-1. Push the repository to GitHub.
-2. In Vercel: **Add New → Project**, import the repo, set **Root Directory** to `frontend`.
-3. Framework preset **Vite** (build `npm run build`, output `dist`) — already set in `frontend/vercel.json`.
-4. Deploy. `vercel.json` rewrites app routes to `index.html` so deep links and refreshes work, while `/assets`, `/demo` and the logo are served as files.
-
-Check locally before deploying:
-
-```bash
-cd frontend
-npm run build && npm run preview   # http://localhost:4173
-```
-
----
 
 ## Technology
 
